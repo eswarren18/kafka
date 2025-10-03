@@ -1,0 +1,12 @@
+# Ignore Kafka release archive and extracted binaries
+kafka_2.13-4.1.0.tgz
+kafka_2.13-4.1.0/
+
+# Ignore virtual environment
+.venv/
+
+# Ignore other common binaries
+*.jar
+*.zip
+*.tar.gz
+*.tgz
